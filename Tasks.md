@@ -14,7 +14,6 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 
 1. Publish files.
 1. Publish comments.
-1. Publish academic information.
 1. Search information relative to your needs.
 1. Filter the posts depending on certain tags.
 1. Delete your posts.
