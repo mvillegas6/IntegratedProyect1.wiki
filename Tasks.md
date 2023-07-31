@@ -29,6 +29,7 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 1. The user can see other posts without having an account. #MANUEL
 1. The user will have a profile panel, with a username occupation and a brief description. #MIGUEL
 1. The files that are posted will be store on an api service.
+1. The app will connect to the api and get all the files and images from there.
 1. The app will have a trending page to see the most searched topics #ESTEBAN
 1. The user will have the capacity to link up to it’s socials. #MIGUEL
 1. The users will be able to download any file published on the website #Esteban
