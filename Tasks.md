@@ -18,20 +18,21 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 1. Filter the posts depending on certain tags.
 1. Delete your posts.
 1. Update your posts.
-1. You can book appointments with the tutors and teachers
 1. You can register in the app, only with the EAFIT mail.
+1. You can login in the app with a previously created user.
 1. Will be a math solver computational intelligence integrated.
 1. The user can upvote and downvote the posts.
 1. The user will be able to join a group (undergraduate degrees).
 1. The user can save the posts on his account.
 1. The app will have a light and dark mode. 
-1. The user can see other posts without having an account. #MANUEL
-1. The user will have a profile panel, with a username occupation and a brief description. #MIGUEL
+1. The user can see other posts without having an account. 
+1. The user will have a profile panel, with a username occupation and a brief description.
 1. The files that are posted will be store on an api service.
-1. The app will connect to the api and get all the files and images from there.
-1. The app will have a trending page to see the most searched topics #ESTEBAN
-1. The user will have the capacity to link up to it’s socials. #MIGUEL
-1. The users will be able to download any file published on the website #Esteban
-1. Will be possible to search for other’s accounts, to see their information #Esteban
+1. The app will have a trending page to see the most searched tags. 
+1. The users will be able to download any file published on the website. 
+1. Will be possible to search for other’s accounts, to see their information. 
+
+
+
 
 ## Requirements
