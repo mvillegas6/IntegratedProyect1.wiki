@@ -18,7 +18,6 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 1. Filter the posts depending on certain tags.
 1. Delete your posts.
 1. Update your posts.
-1. Your profile will have an WhatsApp integrated function (optional).
 1. You can book appointments with the tutors and teachers
 1. You can register in the app, only with the EAFIT mail.
 1. Will be a math solver computational intelligence integrated.
