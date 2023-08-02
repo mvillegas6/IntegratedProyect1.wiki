@@ -10,29 +10,46 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 
 [Vision board link](https://miro.com/app/board/uXjVMyJRp1w=/?share_link_id=23723942276)
 
-## Sprint planning
-
-1. Publish files.
-1. Publish comments.
-1. Search information relative to your needs.
-1. Filter the posts depending on certain tags.
-1. Delete your posts.
-1. Update your posts.
-1. You can register in the app, only with the EAFIT mail.
-1. You can login in the app with a previously created user.
-1. Will be a math solver computational intelligence integrated.
-1. The user can upvote and downvote the posts.
-1. The user will be able to join a group (undergraduate degrees).
-1. The user can save the posts on his account.
-1. The app will have a light and dark mode. 
-1. The user can see other posts without having an account. 
-1. The user will have a profile panel, with a username occupation and a brief description.
-1. The files that are posted will be store on an api service.
-1. The app will have a trending page to see the most searched tags. 
-1. The users will be able to download any file published on the website. 
-1. Will be possible to search for other’s accounts, to see their information. 
-
-
-
-
 ## Requirements
+
+**RF1:** If the user is registered and wants to publish a comment then, the System shall ask and save the comment, if and only if the input is below 300 characters.
+ 
+**RF2:** If the user is registered and wants to publish a file then, the System shall ask and save the file, if and only if the size of file is less than the maximum required. Storing the information in the database in less than 10 seconds.
+
+**RF3:** If the user wants to search information then, the System shall provide the user with the ability to type and search the query, if and only if the input isn't empty. the System will Retrieve from the Database and Show the related file to the query in the UI.
+
+**RF4:** If the user is registered and wants to delete a file then, the System shall be able to delete from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be erased from the database.
+
+**RF5:** As soon as a file is uploaded The System shall Be able to save the file information in the storage API from the user in System UI.
+
+**RF6:** If the user is registered and wants to update a file then, the System shall be able to update from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be updated.
+
+**RF7:** If the user isn't registered in the app then, the System shall provide the user with the ability to register, If and only if the client has a EAFIT email. The obligatory information asked will be; Email and password. Additionally if the user is a teacher or tutor will include a contact number or designated office.
+
+**RF8:** If the user isn't registered in the app then the System shall be able to show from the database all the posts. The unregistered user can only see other posts and download files.
+
+**RF9:** While the user is logged in the System shall be able to show the user it's personal panel. The personal panel should have username, picture, description and related posts. Also if the user is a teacher or tutor contact information.
+
+**RF10:** If the user is registered then, the System Shall provide the user with the ability to login and access the functionalities if and only if the user still exists. The System should be able to retrieve user data from the Database to check if it's registered.
+
+**RF11:** As soon as the user click the filter-button, the System should be able to filter from the database all the posts, If and only if the tag requested is in the post.
+
+**RF12:** The System should provide the user with the ability to see the most searched tags.
+
+**RF13:** The user should Be able to download from the system files, if and only if the format of the file is compatible with downloading.
+
+**RF14:** If the user is logged in the app then, the System should provide the user with the ability to upvote or downvote the posts.
+
+**RF15:** If the user is registered in the app then the System should provide the user with the ability to join a group if and only if the group exists. The groups are the undergraduate degrees courses.
+
+**RF16:** While the user is registering the System could provide the user with the ability to link it's social media accounts.
+
+**RF17:** If the user is logged in, then the System could provide the user with the ability to mark as saved posts in his own account.
+
+**RF18:** The math solver computational intelligence API could provide the user with the ability to resolve math operations, if and only if the API is responding.
+
+**RF19:** If the user searches for another profile then the System could be able to show the information from the database relative to that profile, if and only if the account already exists on the system.
+
+**RF20:** The system could have a dark and light mode.
+
+[RF_Template](https://docs.google.com/spreadsheets/d/1WuSqhg19-s0PL42vAgxiSu0pxXgQPLOy/edit?usp=sharing&ouid=103138899795953522470&rtpof=true&sd=true)
