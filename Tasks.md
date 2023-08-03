@@ -12,7 +12,7 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 
 ## Requirements
 
-**RF1:** If the user is registered and wants to publish a comment then, the System shall ask and save the comment, if and only if the input is below 300 characters.
+**RF1:** If the user is registered and wants to publish a post then, the System shall ask and save the post, if and only the body is below 300 characters.
  
 **RF2:** If the user is registered and wants to publish a file then, the System shall ask and save the file, if and only if the size of file is less than the maximum required. Storing the information in the database in less than 10 seconds.
 
