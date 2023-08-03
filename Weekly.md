@@ -1,5 +1,6 @@
-## Meeting 1
+# Meeting 1
 
+## Manuel Villegas : 
 **What are we doing this week?** 
 
 This week we are working on sprint planning, which includes an explanation of the problem and its context, the vision board of our project, and the functional requirements that we are going to develop on this first sprint.
