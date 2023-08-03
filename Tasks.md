@@ -24,7 +24,7 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 
 **RF6:** If the user is registered and wants to update a file then, the System shall be able to update from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be updated.
 
-**RF7:** If the user isn't registered in the app then, the System shall provide the user with the ability to register, If and only if the client has a EAFIT email. The obligatory information asked will be; Email and password. Additionally if the user is a teacher or tutor will include a contact number or designated office.
+**RF7:** If the user isn't registered in the app then, the System shall provide the user with the ability to register, If and only if the client has a EAFIT email. The obligatory information asked will be; Email and password. Additionally if the user is a teacher or tutor will include a contact number, designated office and schedule.
 
 **RF8:** If the user isn't registered in the app then the System shall be able to show from the database all the posts. The unregistered user can only see other posts and download files.
 
