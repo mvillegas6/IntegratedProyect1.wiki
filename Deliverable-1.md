@@ -31,7 +31,7 @@ We, as a team, intend to develop an app that will help these fellow students in 
 
 ### Descriptions of the problems
 
-In Tutorly, we meant to help solve two big problems students find when pursuing an undergraduate program at EAFIT University: The lack of information and media to know when and where the students can access tutoring lessons for each course and the amount of effort a student puts into searching the web for exercises and tests that could help him in a test usually result in him not finding anything helpful. Both of the problems represent a big step back for most of the students entering University life, and a service like this could help new students settle in more quickly while giving more advanced students a way to ease the study burden.
+In Tutorly, we meant to help solve two big problems students find when pursuing an undergraduate program at EAFIT University: The lack of information and media to know when and where the students can access tutoring lessons for each course and the amount of effort a student puts into searching the web for exercises and tests that could help him in a exam usually resulting in him not finding anything helpful. Both of the problems represent a big step back for most of the students entering University life, and a service like this could help new students settle in more quickly while giving more advanced students a way to ease the study burden.
 
 ## Specific requirements
 ### Functional requirements
