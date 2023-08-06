@@ -7,6 +7,7 @@ We, as a team, intend to develop an app that will help these fellow students in 
 ## References
 
 ## Specific requirements
+### Functional requirements
 
 **RF1**: If the user is registered and wants to publish a post then, the System shall ask and save the post, if and only the body is below 300 characters. **(Must)**
 
