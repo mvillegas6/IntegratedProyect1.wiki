@@ -48,3 +48,39 @@ We, as a team, intend to develop an app that will help these fellow students in 
 **FR19**: If the user searches for another profile then the System could be able to show the information from the database relative to that profile, if and only if the account already exists on the system. **(Could)**
 
 **FR20**: The system could have a dark and light mode. **(Could)**
+
+### Usability requirements
+
+**UR1**: The user will know if he/she is registered/log-in in the app with some message on the page.
+
+**UR2**: The service will allow to write and upload posts in less than 10 seconds.
+
+**UR3**: If a user uploads a posts, other users will have that post available almost immediately. 
+
+**UR4**:
+
+**UR5**:
+
+### Performance requirements
+
+**PR1**:
+
+**PR2**:
+
+**PR3**:
+
+**PR4**:
+
+**PR5**:
+
+### Logical database requirements
+
+**LDR1**:
+
+**LDR2**:
+
+**LDR3**:
+
+**LDR4**:
+
+**LDR5**:
