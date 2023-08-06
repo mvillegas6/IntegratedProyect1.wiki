@@ -9,42 +9,42 @@ We, as a team, intend to develop an app that will help these fellow students in 
 ## Specific requirements
 ### Functional requirements
 
-**RF1**: If the user is registered and wants to publish a post then, the System shall ask and save the post, if and only the body is below 300 characters. **(Must)**
+**FR1**: If the user is registered and wants to publish a post then, the System shall ask and save the post, if and only the body is below 300 characters. **(Must)**
 
-**RF2**: If the user is registered and wants to publish a file then, the System shall ask and save the file, if and only if the size of file is less than the maximum required. Storing the information in the database in less than 10 seconds. **(Must)**
+**FR2**: If the user is registered and wants to publish a file then, the System shall ask and save the file, if and only if the size of file is less than the maximum required. Storing the information in the database in less than 10 seconds. **(Must)**
 
-**RF3**: If the user wants to search information then, the System shall provide the user with the ability to type and search the query, if and only if the input isn't empty. the System will Retrieve from the Database and Show the related file to the query in the UI. **(Must)**
+**FR3**: If the user wants to search information then, the System shall provide the user with the ability to type and search the query, if and only if the input isn't empty. the System will Retrieve from the Database and Show the related file to the query in the UI. **(Must)**
 
-**RF4**: If the user is registered and wants to delete a file then, the System shall be able to delete from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be erased from the database. **(Must)**
+**FR4**: If the user is registered and wants to delete a file then, the System shall be able to delete from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be erased from the database. **(Must)**
 
-**RF5**: As soon as a file is uploaded The System shall Be able to save the file information in the storage API from the user in System UI. **(Must)**
+**FR5**: As soon as a file is uploaded The System shall Be able to save the file information in the storage API from the user in System UI. **(Must)**
 
-**RF6**: If the user is registered and wants to update a file then, the System shall be able to update from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be updated. **(Must)**
+**FR6**: If the user is registered and wants to update a file then, the System shall be able to update from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be updated. **(Must)**
 
-**RF7**: If the user isn't registered in the app then, the System shall provide the user with the ability to register, If and only if the client has a EAFIT email. The obligatory information asked will be; Email and password. Additionally if the user is a teacher or tutor will include a contact number, designated office and schedule. **(Must)**
+**FR7**: If the user isn't registered in the app then, the System shall provide the user with the ability to register, If and only if the client has a EAFIT email. The obligatory information asked will be; Email and password. Additionally if the user is a teacher or tutor will include a contact number, designated office and schedule. **(Must)**
 
-**RF8**: If the user isn't registered in the app then the System shall be able to show from the database all the posts. The unregistered user can only see other posts and download files. **(Must)**
+**FR8**: If the user isn't registered in the app then the System shall be able to show from the database all the posts. The unregistered user can only see other posts and download files. **(Must)**
 
-**RF9**: While the user is logged in the System shall be able to show the user it's personal panel. The personal panel should have username, picture, description and related posts. Also if the user is a teacher or tutor contact information. **(Must)**
+**FR9**: While the user is logged in the System shall be able to show the user it's personal panel. The personal panel should have username, picture, description and related posts. Also if the user is a teacher or tutor contact information. **(Must)**
 
-**RF10**: If the user is registered then, the System Shall provide the user with the ability to login and access the functionalities if and only if the user still exists. The System should be able to retrieve user data from the Database to check if it's registered. **(Must)**
+**FR10**: If the user is registered then, the System Shall provide the user with the ability to login and access the functionalities if and only if the user still exists. The System should be able to retrieve user data from the Database to check if it's registered. **(Must)**
 
-**RF11**: As soon as the user click the filter-button, the System should be able to filter from the database all the posts, If and only if the tag requested is in the post. **(Should)**
+**FR11**: As soon as the user click the filter-button, the System should be able to filter from the database all the posts, If and only if the tag requested is in the post. **(Should)**
 
-**RF12**: The System should provide the user with the ability to see the most searched tags. **(Should)**
+**FR12**: The System should provide the user with the ability to see the most searched tags. **(Should)**
 
-**RF13**: The user should Be able to download from the system files, if and only if the format of the file is compatible with downloading. **(Should)**
+**FR13**: The user should Be able to download from the system files, if and only if the format of the file is compatible with downloading. **(Should)**
 
-**RF14**: If the user is logged in the app then, the System should provide the user with the ability to upvote or downvote the posts. **(Should)**
+**FR14**: If the user is logged in the app then, the System should provide the user with the ability to upvote or downvote the posts. **(Should)**
 
-**RF15**: If the user is registered in the app then the System should provide the user with the ability to join a group if and only if the group exists. The groups are the undergraduate degrees courses. **(Should)**
+**FR15**: If the user is registered in the app then the System should provide the user with the ability to join a group if and only if the group exists. The groups are the undergraduate degrees courses. **(Should)**
 
-**RF16**: While the user is registering the System could provide the user with the ability to link it's social media accounts. **(Could)**
+**FR16**: While the user is registering the System could provide the user with the ability to link it's social media accounts. **(Could)**
 
-**RF17**: If the user is logged in, then the System could provide the user with the ability to mark as saved posts in his own account. **(Could)**
+**FR17**: If the user is logged in, then the System could provide the user with the ability to mark as saved posts in his own account. **(Could)**
 
-**RF18**: The math solver computational intelligence API could provide the user with the ability to resolve math operations, if and only if the API is responding. **(Could)**
+**FR18**: The math solver computational intelligence API could provide the user with the ability to resolve math operations, if and only if the API is responding. **(Could)**
 
-**RF19**: If the user searches for another profile then the System could be able to show the information from the database relative to that profile, if and only if the account already exists on the system. **(Could)**
+**FR19**: If the user searches for another profile then the System could be able to show the information from the database relative to that profile, if and only if the account already exists on the system. **(Could)**
 
-**RF20**: The system could have a dark and light mode. **(Could)**
+**FR20**: The system could have a dark and light mode. **(Could)**
