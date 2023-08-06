@@ -33,25 +33,25 @@ We, as a team, intend to develop an app that will help these fellow students in 
 
 In Tutorly, we meant to help solve two big problems students find when pursuing an undergraduate program at EAFIT University: The lack of information and media to know when and where the students can access tutoring lessons for each course and the amount of effort a student puts into searching the web for exercises and tests that could help him in a exam usually resulting in him not finding anything helpful. Both of the problems represent a big step back for most of the students entering University life, and a service like this could help new students settle in more quickly while giving more advanced students a way to ease the study burden.
 
-###Product Overview
+### Product Overview
 
-##Product perspective:
+* **Product perspective:**
 Tutorly is a new app, inspired by tools like Brainly and Reddit but completely independent and has a different approach.
 **NO ENTENDI EL RESTO**
 **NO ENTENDI EL RESTO**
 
 
 
-##Product functions:
-Tutorly will allow the Eafit students to see in one unique place all the schedules and useful information of all the monitors of Eafit University. Also will provide them the option to search for academic material from previous semesters, such as exams, workshops, guides, etc to help them to prepare for their evaluations 
+* **Product functions:**
+Tutorly will allow the Eafit students to see in one unique place all the schedules and useful information of all the monitors of Eafit University. Also will provide them the option to upload and search for academic material from previous semesters, such as exams, workshops, guides, etc to help them to prepare for their evaluations 
 
-##User characteristics:
+* **User characteristics:**
 Tutorly will be an exclusive app for Eafit members, from students to professors of all semesters and careers. To use it won't be necessary to have any educational level or experience in any job. However, to use certain functions of Tutoly, the user will have to be a professor or a tutor from the university.
 
-##Limitations:
+* **Limitations:**
 There is information that would be very useful to us to include in the app, however, it won't be possible because there is some data that is exclusive to the University and any other user can't use it.
 Also, are many technologies and services that could improve the functionalities of the app, but we don't have the capacity for paying for them, so we won't be able to use those technologies
-Another limitation is that the app won't have a good security system to securely store information from the users
+Another limitation is that the app won't have a good security system to securely store the information from the users
 
 
 ## Specific requirements
