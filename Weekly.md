@@ -17,7 +17,6 @@ This week I put the work into making the sprint plan, explaining the problem, an
 **Was there a problem that we faced?**
 I would say that the bigger problem we faced this week was creating and writing the functional requirements following the template structure.
 
-
 ## Esteban Muriel Roldan
 **What are we doing this week?**
 This week our team and I made the sprint plan after talking about which problem we wanted to solve. Also, we created a survey targeted to Eafit students,  to analyze in depth the problem which we are going to work
