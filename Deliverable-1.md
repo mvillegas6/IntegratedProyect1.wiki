@@ -5,6 +5,31 @@ Tutorly is set for development because we, as students at EAFIT University, find
 We, as a team, intend to develop an app that will help these fellow students in their university journey and give people in EAFIT a space where they can help themselves and others.
 
 ## References
+### User surveys results 
+**¿Which university school does your undergraduate belong to?**
+- Engineering 83,9%
+- Economics 16,1%
+
+**¿Do you regularly go to monitors of the courses you need?**
+- Yes 67,7%
+- No 32,3%
+
+**¿Are there courses in which you have needed a monitor but did not know if there were or did not know their schedules?**
+- Yes 80,6%
+- No 19,4%
+
+**¿Would you like to have a web service where you can quickly access study materials for your subjects and also get all the information about tutoring in your undergraduate program?**
+
+- Yes 96,4%
+- No 3,6%
+
+**¿When you go to a tutoring session, do you find that it has served you?**
+
+- Yes 48,4%
+- No 3,2%
+- Sometimes 48,4%
+
+### Descriptions of the problems
 
 ## Specific requirements
 ### Functional requirements
