@@ -8,6 +8,8 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 
 ## Vision board
 
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/3432c612-7165-4e34-b774-e8fdba7dce80)
+
 [Vision board link](https://miro.com/app/board/uXjVMyJRp1w=/?share_link_id=23723942276)
 
 ## Requirements
