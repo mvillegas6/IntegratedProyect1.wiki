@@ -12,6 +12,12 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 
 [Vision board link](https://miro.com/app/board/uXjVMyJRp1w=/?share_link_id=23723942276)
 
+## Domain model
+
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/987f2055-6359-4315-af04-5ddd50c94360)
+
+[Domain model link](https://miro.com/app/board/uXjVMwqVzX8=/)
+
 ## Requirements
 
 **FR1**: If the user is registered and wants to publish a post then, the System shall ask and save the post, if and only the body is below 300 characters. **(Must)**
