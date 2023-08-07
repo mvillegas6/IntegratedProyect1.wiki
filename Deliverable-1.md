@@ -4,7 +4,6 @@ Tutorly is set for development because we, as students at EAFIT University, find
 
 We, as a team, intend to develop an app that will help these fellow students in their university journey and give people in EAFIT a space where they can help themselves and others.
 
-## References
 ### User surveys results 
 **¿Which university school does your undergraduate belong to?**
 - Engineering 83,9%
@@ -53,7 +52,7 @@ There is information that would be very useful to us to include in the app, howe
 Also, are many technologies and services that could improve the functionalities of the app, but we don't have the capacity for paying for them, so we won't be able to use those technologies
 Another limitation is that the app won't have a good security system to securely store the information from the users
 
-### References 
+### Definitions
 - EAFIT (Escuela de Administración, Finanzas e Instituto Tecnológico).
 
 ## Specific requirements
