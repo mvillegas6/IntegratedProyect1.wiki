@@ -53,6 +53,8 @@ There is information that would be very useful to us to include in the app, howe
 Also, are many technologies and services that could improve the functionalities of the app, but we don't have the capacity for paying for them, so we won't be able to use those technologies
 Another limitation is that the app won't have a good security system to securely store the information from the users
 
+### References 
+- EAFIT (Escuela de Administración, Finanzas e Instituto Tecnológico).
 
 ## Specific requirements
 ### Functional requirements
