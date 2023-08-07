@@ -35,20 +35,20 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 ### Product Overview
 
-#### Product perspective:
+#### Product perspective
 Tutorly is a new app, inspired by tools like Brainly and Reddit but completely independent and has a different approach.
 **NO ENTENDI EL RESTO**
 **NO ENTENDI EL RESTO**
 
 
 
-#### Product functions:
+#### Product functions
 Tutorly will allow the Eafit students to see in one unique place all the schedules and useful information of all the monitors of Eafit University. Also will provide them the option to upload and search for academic material from previous semesters, such as exams, workshops, guides, etc to help them to prepare for their evaluations 
 
-#### User characteristics:
+#### User characteristics
 Tutorly will be an exclusive app for Eafit members, from students to professors of all semesters and careers. To use it won't be necessary to have any educational level or experience in any job. However, to use certain functions of Tutoly, the user will have to be a professor or a tutor from the university.
 
-#### Limitations:
+#### Limitations
 There is information that would be very useful to us to include in the app, however, it won't be possible because there is some data that is exclusive to the University and any other user can't use it.
 Also, are many technologies and services that could improve the functionalities of the app, but we don't have the capacity for paying for them, so we won't be able to use those technologies
 Another limitation is that the app won't have a good security system to securely store the information from the users
