@@ -1,12 +1,11 @@
 # Meeting 1
 
 ## Manuel Villegas 
-**What are we doing this week?** 
 
+**What are we doing this week?** 
 This week we are working on sprint planning, which includes an explanation of the problem and its context, the vision board of our project, and the functional requirements that we are going to develop on this first sprint.
 
 **Was there a problem that we faced?**
-
 It was our first time working with functional requirements so we had problems identifying which ones were functional or non-functional.
 
 ## Miguel Vasquez Bojanini 
@@ -24,3 +23,15 @@ This week our team and I made the sprint plan after talking about which problem 
 
 **Was there a problem that we faced?**
 One problem that we faced was choosing the definitive project that we wanted to work on because there were many different options to choose
+
+# Meeting 2
+## Manuel Villegas
+
+**What did we do last week?**
+Last week we finish the domain model and the functional requirements, we categorized them with the MoSCoW method.
+
+**What are we doing this week?** 
+This week we are working on the 'deliverable 1'. I'm currently filling up the special requirements; Functional, Usability, and others, This by myself and with the help of the other members of the team.
+
+**Was there a problem that we faced?**
+It has been a challenge to determine most of the special requirements, because of our lack of experience in creating software, but with time and some brainstorming, we are achieving our goal.
