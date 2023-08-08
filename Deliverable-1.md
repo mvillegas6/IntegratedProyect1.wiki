@@ -123,12 +123,12 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 ### Logical database requirements
 
-**LDR1**:
+**LDR1**: While the user is using the service, the posts are going to have a high frequency of usage.
 
-**LDR2**:
+**LDR2**: Making a comment and/or uploading a post body will have a 300-character limit.
 
-**LDR3**:
+**LDR3**: The user will only be allowed to upload an image as their profile picture.
 
-**LDR4**:
+**LDR4**: When the user is making a post, the file, if it has one, will have a size limit.
 
 **LDR5**:
