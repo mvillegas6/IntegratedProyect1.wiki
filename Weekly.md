@@ -31,7 +31,7 @@ One problem that we faced was choosing the definitive project that we wanted to 
 Last week we finish the domain model and the functional requirements, we categorized them with the MoSCoW method.
 
 **What are we doing this week?** 
-This week we are working on the 'deliverable 1'. I'm currently filling up the special requirements; Functional, Usability, and others, This by myself and with the help of the other members of the team.
+This week we are working on the 'deliverable 1'. I'm currently filling up the special requirements; Functional, Usability, and others. This by myself and with the help of the other members of the team.
 
 **Was there a problem that we faced?**
 It has been a challenge to determine most of the special requirements, because of our lack of experience in creating software, but with time and some brainstorming, we are achieving our goal.
