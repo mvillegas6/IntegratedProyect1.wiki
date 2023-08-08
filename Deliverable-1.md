@@ -111,13 +111,13 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 ### Performance requirements
 
-**PR1**:
+**PR1**: 1,000,000 free requests per month Up to 3.2 million seconds of compute time per month.
 
-**PR2**:
+**PR2**: It will support images no bigger than 10MB.
 
-**PR3**:
+**PR3**: Uploading a post and reading the posts from the database will take less than 10 seconds.
 
-**PR4**:
+**PR4**:  
 
 **PR5**:
 
