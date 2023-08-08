@@ -105,9 +105,9 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **UR3**: If a user uploads a posts, other users will have that post available almost immediately. 
 
-**UR4**:
+**UR4**: The web will remember the theme the user picked in the service (White or Dark).
 
-**UR5**:
+**UR5**: the user will have accesibilities settings 
 
 ### Performance requirements
 
@@ -131,4 +131,4 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **LDR4**: When the user is making a post, the file, if it has one, will have a size limit.
 
-**LDR5**:
+**LDR5**: The system should verify the EAFIT domain in the user email. 
