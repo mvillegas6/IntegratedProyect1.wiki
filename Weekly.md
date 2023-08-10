@@ -36,6 +36,16 @@ This week we are working on the 'deliverable 1'. I'm currently filling up the sp
 **Was there a problem that we faced?**
 It has been a challenge to determine most of the special requirements, because of our lack of experience in creating software, but with time and some brainstorming, we are achieving our goal.
 
+## Miguel Vasquez Bojanini
+**What did we do last week?**
+Last week, I focused on making the domain model and checking if all the requirements were well categorized inside the MoSCow model.
+
+**What are we doing this week?**
+This week we focused on filling in the information inside Deliverable 1. I specifically stated the purpose, product description, and references. All of this was based on feedback I received from my team.
+
+**Was there a problem that we faced?**
+The problem we faced this week was that most of the information inside the deliverable was very dense, which required changing a lot of the information we had.
+
 ## Esteban Muriel
 
 **What did we do last week?**
