@@ -7,9 +7,7 @@ We, as a team, intend to develop an app that will help these fellow students in 
 ### Product Overview
 
 #### Product perspective
-Tutorly is a new app, inspired by tools like Brainly and Reddit but completely independent and has a different approach.
-**NO ENTENDI EL RESTO**
-**NO ENTENDI EL RESTO**
+The service will be connected to a computational intelligence API to help the user resolve math operations. It will also have a connection to the Cloudinary API to manage all the files that will be uploaded to the app.
 
 #### Product functions
 Tutorly will allow the Eafit students to see in one unique place all the schedules and useful information of all the monitors of Eafit University. Also will provide them the option to upload and search for academic material from previous semesters, such as exams, workshops, guides, etc to help them to prepare for their evaluations 
