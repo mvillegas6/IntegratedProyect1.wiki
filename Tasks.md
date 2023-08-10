@@ -20,7 +20,7 @@ This app, if used correctly, can help students, tutors, and teachers communicate
 
 ## High level design
 
-![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/16e61c06-fb75-44e1-aa30-a09a60ab04b9)
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/6f2b08ec-5479-4246-ad26-82ae0e5d3b5e)
 
 [High level designe link](https://miro.com/app/board/uXjVMvakEYs=/)
 
