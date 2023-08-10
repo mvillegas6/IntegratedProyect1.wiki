@@ -35,3 +35,12 @@ This week we are working on the 'deliverable 1'. I'm currently filling up the sp
 
 **Was there a problem that we faced?**
 It has been a challenge to determine most of the special requirements, because of our lack of experience in creating software, but with time and some brainstorming, we are achieving our goal.
+
+## Esteban Muriel
+
+**What did we do last week? 
+Last week, we categorized all the functional requirements following the MoSCoW method. Also, we started to make the deliverable 1
+**What are we doing this week? 
+This week we are finishing deliverable 1 and we started to plan the first sustentation  
+**Was there a problem that we faced? 
+One problem that we face was understanding and making some parts of deliverable 1 because it was our first writing a document like that
