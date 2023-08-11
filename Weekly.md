@@ -55,4 +55,4 @@ Last week, we categorized all the functional requirements following the MoSCoW m
 This week we are finishing deliverable 1 and we started to plan the first sustentation  
 
 **Was there a problem that we faced?**
-One problem that we face was understanding and making some parts of deliverable 1 because it was our first writing a document like that
+One problem that we faced was understanding and making some parts of deliverable 1 because it was our first writing a document like that
