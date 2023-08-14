@@ -119,7 +119,7 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **PR3**: Uploading a post and reading the posts from the database will take less than 10 seconds.
 
-**PR4**:  
+**PR4**: Will have 512 MB of database storage (ATLAS).
 
 **PR5**:
 
