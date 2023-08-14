@@ -121,7 +121,7 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **PR4**: Will have 512 MB of database storage (ATLAS).
 
-**PR5**:
+**PR5**: The error rate of the app will be less than 4%
 
 ### Logical database requirements
 
