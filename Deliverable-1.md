@@ -21,7 +21,8 @@ Also, are many technologies and services that could improve the functionalities 
 Another limitation is that the app won't have a good security system to securely store the information from the users
 
 ### Definitions
-- EAFIT (Escuela de Administración, Finanzas e Instituto Tecnológico).
+- **EAFIT:** (Escuela de Administración, Finanzas e Instituto Tecnológico).
+- **Academic materials:** Elements that are delivered by the teacher and/or the tutor to the students; They may be tests, books, exercises, or other kinds of resources.
 
 ## References
 ### Description of the problems
