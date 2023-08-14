@@ -25,6 +25,7 @@ Another limitation is that the app won't have a good security system to securely
 - **Academic materials:** Elements that are delivered by the teacher and/or the tutor to the students; They may be tests, books, exercises, or other kinds of resources.
 - **Student:** A person who is studying for some kind of degree at a university.
 - **Tutor:** A person, who could be a teacher or another student, teaching something to a small group of students.
+- **Undergraduate degrees:** Courses provided by the EAFIT University from the different schools: Administration; Science and engineering; Arts and humanities; Law; Economy and finance.
 
 ## References
 ### Description of the problems
