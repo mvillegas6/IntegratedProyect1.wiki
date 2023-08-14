@@ -23,6 +23,7 @@ Another limitation is that the app won't have a good security system to securely
 ### Definitions
 - **EAFIT:** (Escuela de Administración, Finanzas e Instituto Tecnológico).
 - **Academic materials:** Elements that are delivered by the teacher and/or the tutor to the students; They may be tests, books, exercises, or other kinds of resources.
+- **Student:** A person who is studying for some kind of degree at a university.
 
 ## References
 ### Description of the problems
