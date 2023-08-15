@@ -73,7 +73,7 @@ It was our first time working with functional requirements so we had problems id
 Last week I finished making the purpose, product description, and references. Also gather with my team to finish the database requirements in order to have most of the crucial information to finish this SPRINT.
 
 **What are we doing this week?**
-This week we started the code of the project; Making the MVC structure, setting up the templates and the database connection. Also designed the home page, index page and implementing the creation of posts. 
+This week we started the code of the project; Making the MVC structure, setting up the templates and the database connection. Also I designed the home page, and the hole team made the index page and implementing the creation of posts. 
 
 **Was there a problem that we faced?**
 We had a little problem with the design and connection to the database, mainly because we are using Typescript instead of JavaScript so the syntax and methods change.
