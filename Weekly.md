@@ -56,3 +56,32 @@ This week we are finishing deliverable 1 and we started to plan the first susten
 
 **Was there a problem that we faced?**
 One problem that we faced was understanding and making some parts of deliverable 1 because it was our first writing a document like that
+
+# Meeting 3
+
+## Manuel Villegas 
+
+**What are we doing this week?** 
+This week we are working on sprint planning, which includes an explanation of the problem and its context, the vision board of our project, and the functional requirements that we are going to develop on this first sprint.
+
+**Was there a problem that we faced?**
+It was our first time working with functional requirements so we had problems identifying which ones were functional or non-functional.
+
+## Miguel Vasquez Bojanini 
+
+**What did we do last week?**
+Last week I finished making the purpose, product description, and references. Also gather with my team to finish the database requirements in order to have most of the crucial information to finish this SPRINT.
+
+**What are we doing this week?**
+This week we started the code of the project; Making the MVC structure, setting up the templates and the database connection. Also designed the home page, index page and implementing the creation of posts. 
+
+**Was there a problem that we faced?**
+We had a little problem with the design and connection to the database, mainly because we are using Typescript instead of JavaScript so the syntax and methods change.
+
+## Esteban Muriel Roldan
+**What are we doing this week?**
+This week our team and I made the sprint plan after talking about which problem we wanted to solve. Also, we created a survey targeted to Eafit students,  to analyze in depth the problem which we are going to work
+
+
+**Was there a problem that we faced?**
+One problem that we faced was choosing the definitive project that we wanted to work on because there were many different options to choose
