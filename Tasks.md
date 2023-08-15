@@ -6,6 +6,12 @@ The answers made us reaffirm our position about the problem, showing that more t
  
 This app, if used correctly, can help students, tutors, and teachers communicate easily, do things faster, and increase student educational outcomes.
 
+## Elevator pitch
+
+Studying by yourself can be one of the most challenging things you do during your entire student career. You can get confused, not find any materials to practice, feel lost, and just when you decide to go and get help, notice that you know nothing about the course monitor.
+
+With this said, We, as Tutorly developers and active students of EAFIT University, are working to make student life much easier by providing a way for us to share and help each other in the toughest years of our student careers. Maximizing how both academics and students interact, making it faster, simpler, and more efficient. We intend to help you make the most of all the resources we have as active members of the community, showing you that studying is better when you are not alone.
+ 
 ## Vision board
 
 ![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/3432c612-7165-4e34-b774-e8fdba7dce80)
