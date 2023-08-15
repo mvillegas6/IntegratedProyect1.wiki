@@ -61,11 +61,11 @@ One problem that we faced was understanding and making some parts of deliverable
 
 ## Manuel Villegas 
 
-**What are we doing this week?** 
-This week we are working on sprint planning, which includes an explanation of the problem and its context, the vision board of our project, and the functional requirements that we are going to develop on this first sprint.
+**What did we do last week?** Last week we finished all the special requirements and other things for completing the 'deliverable 1'.
 
-**Was there a problem that we faced?**
-It was our first time working with functional requirements so we had problems identifying which ones were functional or non-functional.
+**What are we doing this week?** This week we managed to configure all the necessary things (frameworks, database, and others) to start the coding process, and we managed to build some functionality like uploading posts, getting all the posts, and getting posts by a keyword and their respective front views of the web.
+
+**Was there a problem that we faced?** I encountered a problem with the MongoDB database; the Docker instance wasn't working correctly, but I managed to get it working by creating a database and a user directly on the container.
 
 ## Miguel Vasquez Bojanini 
 
