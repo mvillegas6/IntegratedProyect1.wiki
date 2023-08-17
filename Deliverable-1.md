@@ -135,5 +135,5 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **LDR5**: The system should verify the EAFIT domain in the user email. 
 
-## Video
+### Video
 https://youtu.be/pJiAsAwAYPY
