@@ -134,3 +134,6 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 **LDR4**: When the user is making a post, the file, if it has one, will have a size limit.
 
 **LDR5**: The system should verify the EAFIT domain in the user email. 
+
+## Video
+https://youtu.be/pJiAsAwAYPY
