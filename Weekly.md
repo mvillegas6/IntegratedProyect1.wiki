@@ -86,7 +86,7 @@ This week our team and I made the sprint plan after talking about which problem 
 **Was there a problem that we faced?**
 One problem that we faced was choosing the definitive project that we wanted to work on because there were many different options to choose
 
-# feedback delivery 1
+# Feedback delivery 1
 
 **What actions should we still take?**
 Since the beginning of the course, we have been very organized and punctual with all the objectives that we have, so we should still be working like that for the rest of the semester to develop a great project 
