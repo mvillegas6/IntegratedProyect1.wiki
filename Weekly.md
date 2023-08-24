@@ -98,5 +98,13 @@ Until now we were working with technologies that we already knew, so it would be
 **What should we stop doing?**
 We should stop being so easily distracted when we meet to work together in order to improve the quality and make better use of working time
 
+# Meeting 4
 
+## Manuel Villegas
+
+**What did we do last week?** Last week we managed to deliver the first product and show the basic functionalities (get, post) and how the web app looks.
+
+**What are we doing this week?** This week I worked on some routes for the posts, including how a user can update and delete posts. I also designed their respective views, and we merged the code with the other functionalities developed by the other members.
+
+**Was there a problem that we faced?** We faced a problem when merging the branches by pull request on github; another member and I worked on the same file, and it encountered a conflict in the code. We managed to get it working by selecting which lines of code to keep.
 
