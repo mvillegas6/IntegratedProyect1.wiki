@@ -108,3 +108,11 @@ We should stop being so easily distracted when we meet to work together in order
 
 **Was there a problem that we faced?** We faced a problem when merging the branches by pull request on github; another member and I worked on the same file, and it encountered a conflict in the code. We managed to get it working by selecting which lines of code to keep.
 
+## Miguel Vásquez Bojanini
+
+**What did we do last week?** We finished details in order to deliver the first SPRINT. Things like the elevator pitch, video and looks of the app where the priority, but also focusing in putting together everything for the next SPRINT.
+
+**What are we doing this week?** This week I used different NPM packages focused on making the login, logout, and register functionalities work with their respective views and security in the app. As it is right now, the user can register and login, logout if he's logged in, and create posts only if he's logged in.
+
+**Was there a problem that we faced?** The problem I faced last week is related to the implementation of some JavaScript packages in TypeScript, making it confusing to implement and having to look up the solution online from time to time.
+
