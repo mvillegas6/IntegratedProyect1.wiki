@@ -7,30 +7,29 @@ We, as a team, intend to develop an app that will help these fellow students in 
 ### Product Overview
 
 #### Product perspective
-The service will be connected to a computational intelligence API to help the user resolve math operations. It will also have a connection to the Cloudinary API to manage all the files that will be uploaded to the app.
+The service will be connected to a computational intelligence API to help the user resolve math operations. It will also have a connection to the Cloudinary API to manage all the files uploaded to the app.
 
 #### Product functions
-Tutorly will allow the Eafit students to see in one unique place all the schedules and useful information of all the monitors of Eafit University. Also will provide them the option to upload and search for academic material from previous semesters, such as exams, workshops, guides, etc to help them to prepare for their evaluations 
+Tutorly will allow the Eafit students to see in one unique place all the schedules and useful information of all the monitors of Eafit University. The app will also provide them the option to upload and search for academic material from previous semesters, such as exams, workshops and guides.
 
 #### User characteristics
-Tutorly will be an exclusive app for Eafit members, from students to professors of all semesters and careers. To use it won't be necessary to have any educational level or experience in any job. However, to use certain functions of Tutoly, the user will have to be a professor or a tutor from the university.
+Tutorly will be an exclusive app for EAFIT members, from students to professors of all semesters and careers. To use it won't be necessary to have any educational level or experience in any job. However, to use certain functions of Tutorly, the user will have to be a professor or a tutor from the university.
 
 #### Limitations
-There is information that would be very useful to us to include in the app, however, it won't be possible because there is some data that is exclusive to the University and any other user can't use it.
-Also, are many technologies and services that could improve the functionalities of the app, but we don't have the capacity for paying for them, so we won't be able to use those technologies
-Another limitation is that the app won't have a good security system to securely store the information from the users
+There is information that would be very useful to us to include in the app; however, it won't be possible because there is some data that is exclusive to the University and any other user can't use it.
+Also, are many technologies and services that could improve the functionalities of the app, but we don't have the capacity to pay them, so we won't be able to use those resources. Another limitation is that the app won't have a good security system to store the information from the users securely.
 
 ### Definitions
 - **EAFIT:** (Escuela de Administración, Finanzas e Instituto Tecnológico).
 - **Academic materials:** Elements that are delivered by the teacher and/or the tutor to the students; They may be tests, books, exercises, or other kinds of resources.
-- **Student:** A person who is studying for some kind of degree at a university.
-- **Tutor:** A person, who could be a teacher or another student, teaching something to a small group of students.
-- **Undergraduate degrees:** Courses provided by the EAFIT University from the different schools: Administration; Science and engineering; Arts and humanities; Law; Economy and finance.
+- **Student:** A person studying for some kind of degree at a university.
+- **Tutor:** A person who could be a teacher or another student, teaching something to a small group of students.
+- **Undergraduate degrees:** Courses provided by the EAFIT University from the different schools: Administration, Science and Engineering, Arts and Humanities, Law and Economy and Finance.
 
 ## References
 ### Description of the problems
 
-In Tutorly, we meant to help solve two big problems students find when pursuing an undergraduate program at EAFIT University: The lack of information and media to know when and where the students can access tutoring lessons for each course and the amount of effort a student puts into searching the web for exercises and tests that could help him in a exam usually resulting in him not finding anything helpful. Both of the problems represent a big step back for most of the students entering University life, and a service like this could help new students settle in more quickly while giving more advanced students a way to ease the study burden.
+In Tutorly, we meant to help solve two big problems students find when pursuing an undergraduate program at EAFIT University: The lack of information and media to know when and where the students can access tutoring lessons for each course and the amount of effort a student puts into searching the web for exercises and tests that could help him in an exam usually resulting in him not finding anything helpful. Both of the problems represent a big step back for most of the students entering University life. A service like this could help new students settle in more quickly while giving more advanced students a way to ease the study burden.
 
 ### User surveys results 
 **¿Which university school does your undergraduate belong to?**
@@ -50,7 +49,7 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 - Yes 96,4%
 - No 3,6%
 
-**¿When you go to a tutoring session, do you find that it has served you?**
+**¿When you go to a tutoring session, do you find that it served you?**
 
 - Yes 48,4%
 - No 3,2%
