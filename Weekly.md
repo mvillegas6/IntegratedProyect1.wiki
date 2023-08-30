@@ -116,3 +116,11 @@ We should stop being so easily distracted when we meet to work together in order
 
 **Was there a problem that we faced?** The problem I faced last week is related to the implementation of some JavaScript packages in TypeScript, making it confusing to implement and having to look up the solution online from time to time.
 
+## Esteban Muriel Roldan
+
+**What did we do last week? 
+Last week we made the connection with the service of Cloudinary with our app to manage all the uploads of images on the web, storing that information on folders of Cloudinary
+**What are we doing this week? 
+This week we started to implement better designs on the web, beginning with a sidebar that will allow the user to filter the post depending on categories
+**Was there a problem that we faced? 
+We had a problem implementing the storing service (Cloudinary) with the app because some functions were not working correctly with Typescr
