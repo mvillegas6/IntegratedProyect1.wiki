@@ -11,6 +11,17 @@
 
 
 # 2. Mockups
+## 1.1 Home page
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/4758561c-0630-4ad0-ae13-d0bf360747b2)
+
+## 1.2 Show page
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/2109661b-8a8b-4883-887a-cef071380180)
+
+## 1.3 Tutors page
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/8147eead-d985-4782-98cd-e6c4d9e61f19)
+
+## 1.4 Post details page
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/0dde29e9-feb2-4390-b6c3-a6222192a178)
 
 # 3. Repository
 
