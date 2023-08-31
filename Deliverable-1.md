@@ -98,7 +98,7 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **FR20**: The system could have a dark and light mode. **(Could)**
 
-**FR21**: The system shall give the user the option to post comments inside a post. **Shall**
+**FR21**: If the user is logged in then the system shall provide the user with the ability to write comments inside a post. **Shall**
 
 **FR22**: The system shall give the user the option to see the details of a post, when clicking on it. **Shall**
 
