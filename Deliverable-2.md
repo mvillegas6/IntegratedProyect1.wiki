@@ -3,6 +3,8 @@
 [Miro diagrams](https://miro.com/app/board/uXjVMpyyNVo=/?share_link_id=248605771070)
 
 ## 1.1 Deployment Diagram
+<img width="1333" alt="Captura de pantalla 2023-08-31 a la(s) 12 16 41 p m" src="https://github.com/mvillegas6/IntegratedProyect1/assets/140736918/b8c2122b-4a26-4754-bf22-9edd973dcdf6">
+
 
 ## 1.2. Component Diagram
 
