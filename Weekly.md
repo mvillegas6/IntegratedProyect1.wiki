@@ -114,3 +114,5 @@ This week we started to implement better designs on the web, beginning with a si
 
 **Was there a problem that we faced?**
 We had a problem implementing the storing service (Cloudinary) with the app because some functions were not working correctly with Typescript.
+
+# Metting 5
