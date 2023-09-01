@@ -116,3 +116,8 @@ This week we started to implement better designs on the web, beginning with a si
 We had a problem implementing the storing service (Cloudinary) with the app because some functions were not working correctly with Typescript.
 
 # Metting 5
+**What did we do last week?** Last week, I worked on some functionalities for the app, like update, delete, and some views, such as the details page of each post.
+
+**What are we doing this week?** This week I worked on getting the filters for the posts ready, filtering by faculty and by degree. Also,  as a team, we designed some mockups for how the app will look and re-established the models of the user and post.
+
+**Was there a problem that we faced?** This week, the team and I did not find any major problems; we only found some code errors, but nothing we as a team couldn't manage.
