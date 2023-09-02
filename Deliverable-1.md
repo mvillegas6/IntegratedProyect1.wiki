@@ -58,43 +58,43 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 ## Specific requirements
 ### Functional requirements
 
-**FR1**: If the user is registered and wants to publish a post then, the System shall ask and save the post, if and only the body is below 300 characters. **(Must)**
+**FR1**: If the user is registered and wants to publish a post then, the System shall provide the user with the ability to fill the post form, if and only the body is below 300 characters. **(Must)**
 
-**FR2**: If the user is registered and wants to publish a file then, the System shall ask and save the file, if and only if the size of file is less than the maximum required. Storing the information in the database in less than 10 seconds. **(Must)**
+**FR2**: If the user is registered and wants to publish a file then, the System shall provide the user with the ability to upload the file, if and only if the size of file is less than the maximum required. Storing the information in the database in less than 10 seconds. **(Must)**
 
-**FR3**: If the user wants to search information then, the System shall provide the user with the ability to type and search the query, if and only if the input isn't empty. the System will Retrieve from the Database and Show the related file to the query in the UI. **(Must)**
+**FR3**: If the user wants to search information then, the System shall provide the user with the ability to search for the query. the System will Retrieve from the Database and Show the related file to the query in the UI. **(Must)**
 
 **FR4**: If the user is registered and wants to delete a file then, the System shall be able to delete from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be erased from the database. **(Must)**
 
-**FR5**: As soon as a file is uploaded The System shall Be able to save the file information in the storage API from the user in System UI. **(Must)**
+**FR5**: As soon as a file is uploaded, the System shall be able to save the file information in the storage API from the user in System UI. **(Must)**
 
-**FR6**: If the user is registered and wants to update a file then, the System shall be able to update from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be updated. **(Must)**
+**FR6**: If the user is registered and wants to update a file then, the System shall provide the user with the ability to change the information inside the post, if and only if the user is the owner of the post. All the files and information related to the post will be updated. **(Must)**
 
-**FR7**: If the user isn't registered in the app then, the System shall provide the user with the ability to register, If and only if the client has a EAFIT email. The obligatory information asked will be; Email and password. Additionally if the user is a teacher or tutor will include a contact number, designated office and schedule. **(Must)**
+**FR7**: If the user isn't registered in the app then, the System shall provide the user with the ability to register, If and only if the client has a EAFIT email. The obligatory information asked will be; Email and password. Additionally if the user is a teacher or tutor the from will include a contact number, designated office and schedule. **(Must)**
 
-**FR8**: If the user isn't registered in the app then the System shall be able to show from the database all the posts. The unregistered user can only see other posts and download files. **(Must)**
+**FR8**: If the user isn't registered in the app then, the System shall provide the user with the ability to see all the posts. The unregistered user can only see other posts and download files. **(Must)**
 
-**FR9**: While the user is logged in the System shall be able to show the user it's personal panel. The personal panel should have username, picture, description and related posts. Also if the user is a teacher or tutor contact information. **(Must)**
+**FR9**: While the user is logged in, the System shall provide the user with the ability to see his personal panel. The personal panel should have username, picture, description and related posts. Also if the user is a teacher or tutor the personal panel should include contact information, schedule and office. **(Must)**
 
-**FR10**: If the user is registered then, the System Shall provide the user with the ability to login and access the functionalities if and only if the user still exists. The System should be able to retrieve user data from the Database to check if it's registered. **(Must)**
+**FR10**: If the user is registered then, the System Shall provide the user with the ability to login. If and only if the user still exists inside the database. **(Must)**
 
-**FR11**: As soon as the user click the filter-button, the System should be able to filter from the database all the posts, If and only if the tag requested is in the post. **(Should)**
+**FR11**: As soon as the user click a filter-button, the System should provide the user with the ability to see all related filtered posts. **(Should)**
 
 **FR12**: The System should provide the user with the ability to see the most searched tags. **(Should)**
 
-**FR13**: The user should Be able to download from the system files, if and only if the format of the file is compatible with downloading. **(Should)**
+**FR13**: The user should be able to download from the system files, if and only if the format of the file is compatible with downloading. **(Should)**
 
 **FR14**: If the user is logged in the app then, the System should provide the user with the ability to upvote or downvote the posts. **(Should)**
 
-**FR15**: If the user is registered in the app then the System should provide the user with the ability to join a group if and only if the group exists. The groups are the undergraduate degrees courses. **(Should)**
+**FR15**: If the user is registered in the app then, the System should provide the user with the ability to join a group. If and only if the group exists. The groups are the undergraduate degrees courses. **(Should)**
 
-**FR16**: While the user is registering the System could provide the user with the ability to link it's social media accounts. **(Could)**
+**FR16**: While the user is in the process of registering, the System could provide the user with the ability to link his social media accounts. **(Could)**
 
 **FR17**: If the user is logged in, then the System could provide the user with the ability to mark as saved posts in his own account. **(Could)**
 
 **FR18**: The math solver computational intelligence API could provide the user with the ability to resolve math operations, if and only if the API is responding. **(Could)**
 
-**FR19**: If the user searches for another profile then the System could be able to show the information from the database relative to that profile, if and only if the account already exists on the system. **(Could)**
+**FR19**: If the user searches for another profile then, the System could provide the user with the ability to see the personal panel of the searched profile. If and only if the account exists on the system. **(Could)**
 
 **FR20**: The system could have a dark and light mode. **(Could)**
 
