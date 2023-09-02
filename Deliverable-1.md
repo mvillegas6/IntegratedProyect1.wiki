@@ -100,7 +100,9 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **FR21**: If the user is logged in then the system shall provide the user with the ability to write comments inside a post. **Shall**
 
-**FR22**: The system shall give the user the option to see the details of a post, when clicking on it. **Shall**
+**FR22**: The system shall provide the user with the ability to see the details of a post, when clicking on it. **Shall**
+
+**FR23**: If the user is logged in then, the System should provide the user with the ability to use full functionalities of the app, this functionalities are: Create posts, Read posts, Update posts, Delete posts, Comment inside posts, join groups, access to monitors and other profiles personal panels. 
 
 ### Usability requirements
 
