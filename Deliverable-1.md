@@ -58,7 +58,7 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 ## Specific requirements
 ### Functional requirements
 
-**FR1**: If the user is registered and wants to publish a post then, the System shall provide the user with the ability to fill the post form, if and only the body is below 300 characters. **(Must)**
+**FR1**: If the user is registered and wants to publish a post then, the System shall provide the user with the ability to fill the post form, the body should be below 300 characters. **(Must)**
 
 **FR2**: If the user is registered and wants to publish a file then, the System shall provide the user with the ability to upload the file, if and only if the size of file is less than the maximum required. Storing the information in the database in less than 10 seconds. **(Must)**
 
