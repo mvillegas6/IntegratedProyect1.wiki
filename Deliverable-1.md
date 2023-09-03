@@ -31,7 +31,7 @@ Also, are many technologies and services that could improve the functionalities 
 
 In Tutorly, we meant to help solve two big problems students find when pursuing an undergraduate program at EAFIT University: The lack of information and media to know when and where the students can access tutoring lessons for each course and the amount of effort a student puts into searching the web for exercises and tests that could help him in an exam usually resulting in him not finding anything helpful. Both of the problems represent a big step back for most of the students entering University life. A service like this could help new students settle in more quickly while giving more advanced students a way to ease the study burden.
 
-### User surveys results 
+### User survey results 
 **¿Which university school does your undergraduate belong to?**
 - Engineering 83,9%
 - Economics 16,1%
@@ -58,13 +58,13 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 ## Specific requirements
 ### Functional requirements
 
-**FR1**: If the user is registered and wants to publish a post then, the System shall provide the user with the ability to fill the post form, the body should be below 300 characters. **(Must)**
+**FR1**: If the user is registered and wants to publish a post then, the System shall provide the user with the ability to fill out the post form, the body should be below 300 characters. **(Must)**
 
-**FR2**: If the user is registered and wants to publish a file then, the System shall provide the user with the ability to upload the file, if and only if the size of file is less than the maximum required. Storing the information in the database in less than 10 seconds. **(Must)**
+**FR2**: If the user is registered and wants to publish a file then, the System shall provide the user with the ability to upload the file, if and only if the size of the file is less than the maximum required. Storing the information in the database in less than 10 seconds. **(Must)**
 
-**FR3**: If the user wants to search information then, the System shall provide the user with the ability to search for the query. the System will Retrieve from the Database and Show the related file to the query in the UI. **(Must)**
+**FR3**: If the user wants to search for information then, the System shall provide the user with the ability to search for the query. The system will Retrieve from the Database and Show the related file to the query in the UI. **(Must)**
 
-**FR4**: If the user is registered and wants to delete a file then, the System shall be able to delete from the database the post, if and only if the user is the owner of the post. All the files and information related to the post will be erased from the database. **(Must)**
+**FR4**: If the user is registered and wants to delete a post then, the System shall provide the user with the ability to delete the post, if and only if the user is the owner of the post. All the files and information related to the post will be erased from the database **(Must)**
 
 **FR5**: As soon as a file is uploaded, the System shall be able to save the file information in the storage API from the user in System UI. **(Must)**
 
