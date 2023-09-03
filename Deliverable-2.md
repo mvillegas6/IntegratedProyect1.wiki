@@ -7,6 +7,8 @@
 
 
 ## 1.2. Component Diagram
+![Captura de pantalla 2023-09-03 a la(s) 3 39 46 p m](https://github.com/mvillegas6/IntegratedProyect1/assets/140736918/ae8e31a9-f3dd-4061-bff8-a6f133ee573d)
+
 
 ## 1.3. Data Model
 ![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/256caf49-45aa-4911-94bb-c274c292145b)
