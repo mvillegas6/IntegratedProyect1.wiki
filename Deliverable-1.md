@@ -82,17 +82,17 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **FR12**: The System should provide the user with the ability to see the most searched tags. **(Should)**
 
-**FR13**: The user should be able to download from the system files, if and only if the format of the file is compatible with downloading. **(Should)**
+**FR13**: The system should provide the user with the ability to download files, if and only if the format of the file is compatible with downloading**(Should)**
 
 **FR14**: If the user is logged in the app then, the System should provide the user with the ability to upvote or downvote the posts. **(Should)**
 
-**FR15**: If the user is registered in the app then, the System should provide the user with the ability to join a group. If and only if the group exists. The groups are the undergraduate degrees courses. **(Should)**
+**FR15**: If the user is registered in the app then, the System should provide the user with the ability to join a group. If and only if the group exists. The groups are the undergraduate degree courses. **(Should)**
 
 **FR16**: While the user is in the process of registering, the System could provide the user with the ability to link his social media accounts. **(Could)**
 
 **FR17**: If the user is logged in, then the System could provide the user with the ability to mark as saved posts in his own account. **(Could)**
 
-**FR18**: The math solver computational intelligence API could provide the user with the ability to resolve math operations, if and only if the API is responding. **(Could)**
+**FR18**: The math solver computational intelligence could be able to resolve math operations from the math solver computational intelligence API, if and only if the API is responding**(Could)**
 
 **FR19**: If the user searches for another profile then, the System could provide the user with the ability to see the personal panel of the searched profile. If and only if the account exists on the system. **(Could)**
 
@@ -100,7 +100,7 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **FR21**: If the user is logged in then the system shall provide the user with the ability to write comments inside a post. **Shall**
 
-**FR22**: The system shall provide the user with the ability to see the details of a post, when clicking on it. **Shall**
+**FR22**: The system shall provide the user with the ability to see the details of a post when clicking on it. **Shall**
 
 **FR23**: If the user is logged in then, the System should provide the user with the ability to use full functionalities of the app, this functionalities are: Create posts, Read posts, Update posts, Delete posts, Comment inside posts, join groups, access to monitors and other profiles personal panels. 
 
