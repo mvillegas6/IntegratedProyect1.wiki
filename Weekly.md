@@ -1,4 +1,4 @@
-# Meeting 1
+# Meeting 1 | 3-08-23
 
 ## Manuel Villegas 
 
@@ -24,7 +24,7 @@ This week our team and I made the sprint plan after talking about which problem 
 **Was there a problem that we faced?**
 One problem that we faced was choosing the definitive project that we wanted to work on because there were many different options to choose
 
-# Meeting 2
+# Meeting 2 | 10-08-23
 ## Manuel Villegas
 
 **What did we do last week?**
@@ -57,7 +57,7 @@ This week we are finishing deliverable 1 and we started to plan the first susten
 **Was there a problem that we faced?**
 One problem that we faced was understanding and making some parts of deliverable 1 because it was our first writing a document like that
 
-# Meeting 3
+# Meeting 3 | 17-08-23
 
 ## Manuel Villegas 
 
@@ -86,7 +86,7 @@ This week our team and I made the sprint plan after talking about which problem 
 **Was there a problem that we faced?**
 One problem that we faced was choosing the definitive project that we wanted to work on because there were many different options to choose
 
-# Meeting 4
+# Meeting 4 | 24-08-23
 
 ## Manuel Villegas
 
@@ -115,7 +115,7 @@ This week we started to implement better designs on the web, beginning with a si
 **Was there a problem that we faced?**
 We had a problem implementing the storing service (Cloudinary) with the app because some functions were not working correctly with Typescript.
 
-# Metting 5
+# Metting 5 | 31-08-23
 
 ## Manuel Villegas Michel
 
