@@ -124,3 +124,11 @@ We had a problem implementing the storing service (Cloudinary) with the app beca
 **What are we doing this week?** This week I worked on getting the filters for the posts ready, filtering by faculty and by degree. Also,  as a team, we designed some mockups for how the app will look and re-established the models of the user and post.
 
 **Was there a problem that we faced?** This week, the team and I did not find any major problems; we only found some code errors, but nothing we as a team couldn't manage.
+
+## Miguel Vásquez Bojanini 
+
+**What did we do last week?** Last week I used different NPM packages focused on making the login, logout, and register functionalities work with their respective views and security in the app. As it is right now, the user can register and login, logout if he's logged in, and create posts only if he's logged in.
+
+**What are we doing this week?** This week I'm working in the reworking the styles of the show page, removing all the bootstrap and implementing flexbox for the layout inside the service, making it responsive for various screen sizes.
+
+**Was there a problem that we faced?** The problem I faced this week was remembering all the CSS concepts needed in order to make the show page look good and responsive.
