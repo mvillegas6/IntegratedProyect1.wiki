@@ -30,5 +30,6 @@
 # 3. Repository
 
 # 4. Video
+https://youtu.be/_VtSe8ozBKU
 
 # 5. Project management
