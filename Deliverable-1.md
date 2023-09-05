@@ -66,13 +66,13 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **FR4**: If the user is registered and wants to delete a post then, the System shall provide the user with the ability to delete the post, if and only if the user is the owner of the post. All the files and information related to the post will be erased from the database **(Must)**
 
-**FR5**: As soon as a file is uploaded, the System shall be able to save the file information in the storage API from the user in System UI. **(Must)**
+**FR5**: As soon as the user clicks on a post, the system shall be able to fetch the media from the storage API. **(Must)**
 
 **FR6**: If the user is registered and wants to update a file then, the System shall provide the user with the ability to change the information inside the post, if and only if the user is the owner of the post. All the files and information related to the post will be updated. **(Must)**
 
 **FR7**: If the user isn't registered in the app then, the System shall provide the user with the ability to register, If and only if the client has a EAFIT email. The obligatory information asked will be; Email and password. Additionally if the user is a teacher or tutor the from will include a contact number, designated office and schedule. **(Must)**
 
-**FR8**: If the user isn't registered in the app then, the System shall provide the user with the ability to see all the posts. The unregistered user can only see other posts and download files. **(Must)**
+**FR8**: If the user isn't registered in the app, then the system shall provide the user with the ability to see all the posts. The unregistered user can only see other posts and download files. **(Must)**
 
 **FR9**: While the user is logged in, the System shall provide the user with the ability to see his personal panel. The personal panel should have username, picture, description and related posts. Also if the user is a teacher or tutor the personal panel should include contact information, schedule and office. **(Must)**
 
