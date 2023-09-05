@@ -163,3 +163,14 @@ We had a problem with the implementation of PDF in the app because Cloudinary ha
 
 **Was there a problem that we faced?** This week I didn't have any problems.
 
+## Esteban Muriel Roldan
+
+**What did we do last week?**
+Last week we continued working on deliverable 2 and implementing functions to the app.
+
+**What are we doing this week?**
+This week we finished working on deliverable 2 and did the corrections of deliverable 1. Also continued with the code of the app to have everything ready for the sustentation of next week.
+
+**Was there a problem that we faced?**
+This week we did not have any problems.
+
