@@ -84,7 +84,7 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **FR13**: The system should provide the user with the ability to download files, if and only if the format of the file is compatible with downloading**(Should)**
 
-**FR14**: If the user is logged in the app then, the System should provide the user with the ability to upvote or downvote the posts. **(Should)**
+**FR14**: If the user is logged in to the app, then the system should provide the user with the ability to vote on the posts. Each user can vote only once for each post, whether they upvote or downvote. **(Should)**
 
 **FR15**: If the user is registered in the app then, the System should provide the user with the ability to join a group. If and only if the group exists. The groups are the undergraduate degree courses. **(Should)**
 
@@ -96,7 +96,7 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **FR19**: If the user searches for another profile then, the System could provide the user with the ability to see the personal panel of the searched profile. If and only if the account exists on the system. **(Could)**
 
-**FR20**: The system could have a dark and light mode. **(Could)**
+**FR20**: The system could provide the user with the ability to switch between light and dark modes. The button will be located on the home page. **(Could)**
 
 **FR21**: If the user is logged in then the system shall provide the user with the ability to write comments inside a post. **Shall**
 
