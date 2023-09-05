@@ -132,3 +132,14 @@ We had a problem implementing the storing service (Cloudinary) with the app beca
 **What are we doing this week?** This week I'm working in the reworking the styles of the show page, removing all the bootstrap and implementing flexbox for the layout inside the service, making it responsive for various screen sizes.
 
 **Was there a problem that we faced?** The problem I faced this week was remembering all the CSS concepts needed in order to make the show page look good and responsive.
+
+## Meeting 6 | 07-09-23
+
+## Miguel Vasquez Bojanini
+
+**What did we do last week?** Last week I'm working in the reworking the styles of the show page, removing all the bootstrap and implementing flexbox for the layout inside the service, making it responsive for various screen sizes.
+
+**What are we doing this week?** This week we are finishing the deliverable 2, I focused on making the deployment diagram and recording the elevator pitch for this SPRINT.
+
+**Was there a problem that we faced?** This week I didn't have any problems.
+
