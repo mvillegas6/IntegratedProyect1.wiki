@@ -147,6 +147,14 @@ We had a problem with the implementation of PDF in the app because Cloudinary ha
 
 # Meeting 6 | 07-09-23
 
+## Manuel Villegas Michel
+
+**What did we do last week?** Last week I worked on getting the filters for the posts ready, filtering by faculty and by degree.
+
+**What are we doing this week?** This week, we managed to finish deliverable 2, and I personally worked on the data model diagram and the README file, explaining everything about the project and how to run it.
+
+**Was there a problem that we faced?** This week we didn't face any problems.
+
 ## Miguel Vasquez Bojanini
 
 **What did we do last week?** Last week I worked on reworking the styles of the show page, removing all the bootstrap and implementing flexbox for the layout inside the service, making it responsive for various screen sizes.
