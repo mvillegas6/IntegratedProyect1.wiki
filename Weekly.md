@@ -127,19 +127,31 @@ We had a problem implementing the storing service (Cloudinary) with the app beca
 
 ## Miguel Vásquez Bojanini 
 
-**What did we do last week?** Last week I used different NPM packages focused on making the login, logout, and register functionalities work with their respective views and security in the app. As it is right now, the user can register and login, logout if he's logged in, and create posts only if he's logged in.
+**What did we do last week?** Last week I used different NPM packages focused on making the login, logout, and register functionalities work with their respective views and security in the app. As it is right now, the user can register and log in, logout if he's logged in, and create posts only if he's logged in.
 
-**What are we doing this week?** This week I'm working in the reworking the styles of the show page, removing all the bootstrap and implementing flexbox for the layout inside the service, making it responsive for various screen sizes.
+**What are we doing this week?** This week I'm working on reworking the styles of the show page, removing all the bootstrap, and implementing flexbox for the layout inside the service, making it responsive for various screen sizes.
 
 **Was there a problem that we faced?** The problem I faced this week was remembering all the CSS concepts needed in order to make the show page look good and responsive.
 
-## Meeting 6 | 07-09-23
+## Esteban Muriel Roldan
+
+**What did we do last week?**
+Last week we finished the implementation of the sidebar and the post-filters based on categories, faculties, and degrees. Also, we finished everything related to the account management in the app.
+
+**What are we doing this week?**
+This week we implemented the option to upload pdf and store them on Cloudinary. Also, we added the function to download the pdf from the page. We allowed the users to update and delete the posts that belonged to them. Finally, we worked on the diagrams of the deliverable 2.
+
+**Was there a problem that we faced?**
+We had a problem with the implementation of PDF in the app because Cloudinary had some restrictions with that format of file.
+
+
+# Meeting 6 | 07-09-23
 
 ## Miguel Vasquez Bojanini
 
-**What did we do last week?** Last week I'm working in the reworking the styles of the show page, removing all the bootstrap and implementing flexbox for the layout inside the service, making it responsive for various screen sizes.
+**What did we do last week?** Last week I worked on reworking the styles of the show page, removing all the bootstrap and implementing flexbox for the layout inside the service, making it responsive for various screen sizes.
 
-**What are we doing this week?** This week we are finishing the deliverable 2, I focused on making the deployment diagram and recording the elevator pitch for this SPRINT.
+**What are we doing this week?** This week we are finishing deliverable 2, I focused on making the deployment diagram and recording the elevator pitch for this SPRINT.
 
 **Was there a problem that we faced?** This week I didn't have any problems.
 
