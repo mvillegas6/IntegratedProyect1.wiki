@@ -110,31 +110,31 @@ In Tutorly, we meant to help solve two big problems students find when pursuing 
 
 **UR2**: The service will allow to write and upload posts in less than 10 seconds.
 
-**UR3**: If a user uploads a posts, other users will have that post available almost immediately. 
+**UR3**: If a user uploads a post, the system should save it so other users will have that post available almost immediately. 
 
-**UR4**: The web will remember the theme the user picked in the service (White or Dark).
+**UR4**: The web browser will remember the last theme picked by the user inside the service (White or Dark).
 
-**UR5**: the user will have accesibilities settings 
+**UR5**: the user will have accessibilities settings; like changing information inside his personal panel, deleting his account and seeing the marked posts the user has. 
 
 ### Performance requirements
 
-**PR1**: 1,000,000 free requests per month Up to 3.2 million seconds of compute time per month.
+**PR1**: The system will have 1,000,000 free requests and up to 3.2 million seconds of compute time per month, due to restrictions of the deployment service.
 
-**PR2**: It will support images no bigger than 10MB.
+**PR2**: The system will support images no bigger than 10MB, due to max file size inside Cloudinary API.
 
-**PR3**: Uploading a post and reading the posts from the database will take less than 10 seconds.
+**PR3**: The system should take less than 5 seconds to upload a post and redirect to the main posts page.
 
-**PR4**: Will have 512 MB of database storage.
+**PR4**: The database Will have 512 MB of database storage.
 
-**PR5**: The error rate of the app will be less than 4%
+**PR5**: The error rate of the app should be less than 4%, considering the quantity of users active.
 
 ### Logical database requirements
 
 **LDR1**: While the user is using the service, the posts are going to have a high frequency of usage.
 
-**LDR2**: Making a comment and/or uploading a post body will have a 300-character limit.
+**LDR2**: When making a comment and/or uploading a post, the body should have a 300-character limit.
 
-**LDR3**: The user will only be allowed to upload an image as their profile picture.
+**LDR3**: The user should only have an image as their profile picture, the image can be changed in the future if the user wants.
 
 **LDR4**: When the user is making a post, the file, if it has one, will have a size limit.
 
