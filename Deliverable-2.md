@@ -1,6 +1,6 @@
 # 1. Architecture & Data
 
-[Miro diagrams](https://miro.com/app/board/uXjVMpyyNVo=/?share_link_id=248605771070)
+Here you can see the diagrams with more detail [Miro diagrams](https://miro.com/app/board/uXjVMpyyNVo=/?share_link_id=248605771070).
 
 ## 1.1 Deployment Diagram
 <img width="1333" alt="Captura de pantalla 2023-08-31 a la(s) 12 16 41 p m" src="https://github.com/mvillegas6/IntegratedProyect1/assets/140736918/b8c2122b-4a26-4754-bf22-9edd973dcdf6">
@@ -28,8 +28,10 @@
 ![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/0dde29e9-feb2-4390-b6c3-a6222192a178)
 
 # 3. Repository
+Click [here](https://github.com/mvillegas6/IntegratedProyect1) to redirect to the main repo page; there you can see the commits and, at the end, the README file.
 
 # 4. Video
-https://youtu.be/_VtSe8ozBKU
+Here the [Youtube video](https://youtu.be/_VtSe8ozBKU).
 
 # 5. Project management
+To see the requirements and their status, follow the link to the [backlog](https://github.com/users/mvillegas6/projects/1) page. Also, to see the weekly meetings and different tasks, you can go to the [wiki](https://github.com/mvillegas6/IntegratedProyect1/wiki) page.
