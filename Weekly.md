@@ -186,9 +186,16 @@ This week we did not have any problems.
 
 ## Miguel Vasquez Bojanini
 
+
+**What did we do last week?** Last week we are finishing deliverable 2, I focused on making the deployment diagram and recording the elevator pitch for this SPRINT.
+
+**What are we doing this week?** This week we wanted to check if the service was inline with the backlog functionalities for this SPRINT, getting ready for the second review.
+
+**Was there a problem that we faced?** This week I had not a problem, but a little setback when translating the app from English to Spanish for the comfort of our targeted public.
+
 ## Esteban Muriel Roldan
 **What did we do last week?**
-Last week we organized everything to let the app ready for sustentation in Review 2, inserting examples in the Database, testing the app, etc
+Last week we organized everything to let the app ready for sustentation in Review 2, inserting examples in the Database, testing the app, etc.
 
 **What are we doing this week?**
 This week we planned the sustentation and distributed all the information explained in Review 2.
