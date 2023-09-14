@@ -8,3 +8,14 @@ Until now we were working with technologies that we already knew, so it would be
 
 **What should we stop doing?**
 We should stop being so easily distracted when we meet to work together to improve the quality and make better use of working time.
+
+# Delivery 2 
+
+**What actions should we still take?** 
+
+
+**What should we start to do?**
+
+
+**What should we stop doing?**
+
