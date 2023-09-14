@@ -174,7 +174,7 @@ This week we finished working on deliverable 2 and did the corrections of delive
 **Was there a problem that we faced?**
 This week we did not have any problems.
 
-# Meeting 6 | 014-09-23
+# Meeting 6 | 14-09-23
 
 ## Manuel Villegas Michel
 
