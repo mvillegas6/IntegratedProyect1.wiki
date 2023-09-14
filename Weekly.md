@@ -178,6 +178,12 @@ This week we did not have any problems.
 
 ## Manuel Villegas Michel
 
+**What did we do last week?** Last week, we finished deliverable 2 and all the diagrams.
+
+**What are we doing this week?** This week we, together, finished some non-functional requirements for the Sprint 2 presentation, some views, and some security-related tasks.
+
+**Was there a problem that we faced?** This week, we didn't face any major problems.
+
 ## Miguel Vasquez Bojanini
 
 ## Esteban Muriel Roldan
