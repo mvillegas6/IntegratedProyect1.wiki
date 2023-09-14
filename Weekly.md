@@ -187,3 +187,11 @@ This week we did not have any problems.
 ## Miguel Vasquez Bojanini
 
 ## Esteban Muriel Roldan
+**What did we do last week?**
+Last week we organized everything to let the app ready for sustentation in Review 2, inserting examples in the Database, testing the app, etc
+
+**What are we doing this week?**
+This week we planned the sustentation and distributed all the information explained in Review 2.
+
+**Was there a problem that we faced?**
+This week we did not have any problems.
