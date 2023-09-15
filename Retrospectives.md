@@ -12,10 +12,11 @@ We should stop being so easily distracted when we meet to work together to impro
 # Delivery 2 
 
 **What actions should we still take?** 
+This SPRINT, we continued the weekly meetings in order to work on the functionalities all together, which allows us to be on the same page when making commits and merging from other branches to master.
 
+**What should we start to do?** 
+In the second review, we were warned about some copyright issues with the file upload inside the app. The recommendation was that we should mention to the users the problems with unofficial material distribution and keep it under the user's responsibility. Also, because the service is indirectly connected with EAFIT University, Tutorly needs to contain the exact full names of all the degrees and faculties in order to respect the differentiations that the university has already officially declared.
 
-**What should we start to do?**
+In a self-retrospective, we should better organize the backlog of the project, labeling the functionalities with the designated SPRINT in which they were made and writing comments inside to let our teammates know how it works.
 
-
-**What should we stop doing?**
-
+**What should we stop doing?** We should stop investing most of our time in order to make the UI look good before implementing the functionality.
