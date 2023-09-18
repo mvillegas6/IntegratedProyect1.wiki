@@ -174,7 +174,7 @@ This week we finished working on deliverable 2 and did the corrections of delive
 **Was there a problem that we faced?**
 This week we did not have any problems.
 
-# Meeting 6 | 14-09-23
+# Meeting 7 | 14-09-23
 
 ## Manuel Villegas Michel
 
@@ -202,3 +202,13 @@ This week we planned the sustentation and distributed all the information explai
 
 **Was there a problem that we faced?**
 This week we did not have any problems.
+
+# Meeting 8 | 21-09-23
+
+## Manuel Villegas Michel
+
+**What did we do last week?** Last week, we finished some non-functional requirements, some designs, and security-related tasks.
+
+**What are we doing this week?** This week I managed to get the functionalities working so that the user can now like the posts and make comments on each post.
+
+**Was there a problem that we faced?** This week, the major issue that I encountered was how to make the votes for each post and how to make it so that only each user can like each post once.
