@@ -212,3 +212,11 @@ This week we did not have any problems.
 **What are we doing this week?** This week I managed to get the functionalities working so that the user can now like the posts and make comments on each post.
 
 **Was there a problem that we faced?** This week, the major issue that I encountered was how to make the votes for each post and how to make it so that only each user can like each post once.
+
+## Miguel Vásquez Bojanini
+
+**What did we do last week?** Last week we wanted to check if the service was in line with the backlog functionalities for this SPRINT, getting ready for the second review.
+
+**What are we doing this week?** This week I worked in making and designing the personal panel of the users, one of the functionalities planed for this SPRINT. Also made some changes to the design of the app in general.
+
+**Was there a problem that we faced?** This week I faced problems related to the application of the CSS layout for the personal panel of the users.
