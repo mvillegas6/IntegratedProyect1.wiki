@@ -220,3 +220,13 @@ This week we did not have any problems.
 **What are we doing this week?** This week I worked in making and designing the personal panel of the users, one of the functionalities planed for this SPRINT. Also made some changes to the design of the app in general.
 
 **Was there a problem that we faced?** This week I faced problems related to the application of the CSS layout for the personal panel of the users.
+
+## Esteban Muriel Roldan
+**What did we do last week?**
+Last week we did the sustentation of the second review, so we finished all functionalities on the backlog.
+
+**What are we doing this week?**
+This week I worked with Miguel on the personal panel, letting the users add a description and a profile picture. We also worked on the design of that page.
+
+**Was there a problem that we faced?**
+This week we did not have any issues.
