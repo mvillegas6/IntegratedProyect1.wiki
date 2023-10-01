@@ -2,6 +2,8 @@
 
 ## 1.1. Deployment Diagram
 
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/950ab6d2-7c4a-481e-86c5-a663232a8296)
+
 ## 1.2. Component Diagram
 
 ## 1.3. Data Model
