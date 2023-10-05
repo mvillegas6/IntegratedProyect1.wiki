@@ -240,3 +240,11 @@ This week we did not have any issues.
 **What are we doing this week?** This week I worked on the analytics of the project, creating the charts with the ChartJS dependencies, and creating the data page on the application.
 
 **Was there a problem that we faced?** The problem that I encountered was accessing the information in the database and sending it to the chart constructor, but I managed to get it working by creating some variables in the view and then sending it to the script.
+
+## Miguel Vásquez Bojanini
+
+**What did we do last week?** Last week I helped the design of the personal panel of the users in the app.
+
+**What are we doing this week?** This week I completed the pagination for the different views in the user personal panel, allowing him to see his own posts and the liked posts.
+
+**Was there a problem that we faced?** We faced a problem with the different browsers we use, the different default styles on each one can sometimes interfere with the design we planed for the app.
