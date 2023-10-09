@@ -5,7 +5,7 @@
 ![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/950ab6d2-7c4a-481e-86c5-a663232a8296)
 
 ## 1.2. Component Diagram
-![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736834/2ffefb3d-6400-408f-b4b0-f802371a4a67)
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736834/ad793924-ad4f-4c00-8711-c7b834c7b436)
 ## 1.3. Data Model
 
 # 2. Corporate Image
