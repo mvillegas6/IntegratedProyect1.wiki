@@ -12,6 +12,11 @@
 
 # 2. Corporate Image
 
+![Tutorly](https://github.com/mvillegas6/IntegratedProyect1/assets/103463738/f2e4e586-689b-4bab-b224-c98062e75571)
+
+<img width="1440" alt="Captura de pantalla 2023-10-18 a la(s) 4 06 32 p  m" src="https://github.com/mvillegas6/IntegratedProyect1/assets/103463738/4ac930b5-5bbe-46eb-bc7e-0bbcd84b3633">
+
+
 # 3. Repository
 Click [here](https://github.com/mvillegas6/IntegratedProyect1) to redirect to the main repo page; there you can see the commits and, at the end, the README file.
 
