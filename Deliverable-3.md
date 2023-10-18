@@ -13,18 +13,14 @@
 # 2. Corporate Image
 
 # 3. Repository
+Click [here](https://github.com/mvillegas6/IntegratedProyect1) to redirect to the main repo page; there you can see the commits and, at the end, the README file.
 
 # 4. Video
 
 # 5. Project Management
-
-## 5.1. Backlog
-
-## 5.2. Weekly Meetings
-
-## 5.3. Retrospective
+To see the requirements and their status, follow the link to the [backlog](https://github.com/users/mvillegas6/projects/1) page. Also, to see the weekly meetings and different tasks, you can go to the [wiki](https://github.com/mvillegas6/IntegratedProyect1/wiki) page.
 
 # 6. Sprint Review
-
+You can access the retrospective page from [here](https://github.com/mvillegas6/IntegratedProyect1/wiki/Retrospectives).
 
 
