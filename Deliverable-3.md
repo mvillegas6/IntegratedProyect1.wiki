@@ -22,6 +22,7 @@ SLOGAN: Be Smarter, Together
 Click [here](https://github.com/mvillegas6/IntegratedProyect1) to redirect to the main repo page; there you can see the commits and, at the end, the README file.
 
 # 4. Video
+https://youtu.be/AaI2WQOL70M
 
 # 5. Project Management
 To see the requirements and their status, follow the link to the [backlog](https://github.com/users/mvillegas6/projects/1) page. Also, to see the weekly meetings and different tasks, you can go to the [wiki](https://github.com/mvillegas6/IntegratedProyect1/wiki) page.
