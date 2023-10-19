@@ -249,6 +249,17 @@ This week we did not have any issues.
 
 **Was there a problem that we faced?** We faced a problem with the different browsers we use, the different default styles on each one can sometimes interfere with the design we planed for the app.
 
+## Esteban Muriel Roldan
+**What did we do last week?**
+Last week we added functionalities to the personal panel. 
+
+**What are we doing this week?**
+This week we started working on the diagrams of the third review.
+
+**Was there a problem that we faced?**
+This week we did not have any issues.
+
+
 # Meeting 9 | 05-10-23
 
 ## Manuel Villegas Michel
@@ -267,6 +278,17 @@ This week we did not have any issues.
 
 **Was there a problem that we faced? **I faced a problem with MongoDB inheritance and the legacy models of the service, they were not compatible and it crashed the app.
 
+## Esteban Muriel Roldan
+**What did we do last week?**
+Last week I helped with the design of the personal panel of the users in the app and added some features related to the personal panel edition.
+
+**What are we doing this week?**
+This week we started working on implementing the user groups of the application where the users can upload posts related. Every group has a description and picture
+
+**Was there a problem that we faced?**
+This week we did not have any issues.
+
+
 # Meeting 10 | 19-10-23
 
 ## Manuel Villegas Michel
@@ -284,3 +306,13 @@ This week we did not have any issues.
 **What are we doing this week?** This week I focused on fixing the problems with MongoDB and the legacy models in the service, changing the authentication system completely, and making it more flexible and customizable for us the developers.
 
 **Was there a problem that we faced?** I had no problems changing the AUTH system because I previously implemented it in other projects.
+
+## Esteban Muriel Roldan
+**What did we do last week?**
+Last week we implemented some features related to the user groups
+
+**What are we doing this week?**
+This week I still working on adding new features to the groups section
+
+**Was there a problem that we faced?**
+This week we did not have any issues.
