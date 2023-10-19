@@ -259,12 +259,26 @@ This week we did not have any issues.
 
 **Was there a problem that we faced?** The only inconvenience that I faced was determining the number of weeks in each month, but with the help of basic operations, that was solved.
 
+## Miguel Vásquez Bojanini 
+
+**What did we do last week?** Last week I helped with the design of the personal panel of the users in the app.
+
+**What are we doing this week? **This week I focused on making the models of Educators and Admins, making them inherit from the user model and have the same and more parameters compared to the user.
+
+**Was there a problem that we faced? **I faced a problem with MongoDB inheritance and the legacy models of the service, they were not compatible and it crashed the app.
+
 # Meeting 10 | 19-10-23
 
-## Manuel VIllegas Michel
+## Manuel Villegas Michel
 
 **What did we do last week?** Last week, I finished all the analytics and charts for the admin on the respective page.
 
 **What are we doing this week?** This week I started with the implementation of the educator and the respective pages, searching for educators, and finding a way to update their schedules and offices.
 
 **Was there a problem that we faced?** I did not encounter any problems this week.
+
+## Miguel Vásquez Bojanini
+
+**What did we do last week? **Last week I focused on making the models of Educators and Admins, making them inherit from the user model and have the same and more parameters compared to the user.
+**What are we doing this week?** This week I focused on fixing the problems with MongoDB and the legacy models in the service, changing the authentication system completely, and making it more flexible and customizable for us the developers.
+**Was there a problem that we faced?** I had no problems changing the AUTH system because I previously implemented it in other projects.
