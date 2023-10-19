@@ -279,6 +279,8 @@ This week we did not have any issues.
 
 ## Miguel Vásquez Bojanini
 
-**What did we do last week? **Last week I focused on making the models of Educators and Admins, making them inherit from the user model and have the same and more parameters compared to the user.
+**What did we do last week?** Last week I focused on making the models of Educators and Admins, making them inherit from the user model and have the same and more parameters compared to the user.
+
 **What are we doing this week?** This week I focused on fixing the problems with MongoDB and the legacy models in the service, changing the authentication system completely, and making it more flexible and customizable for us the developers.
+
 **Was there a problem that we faced?** I had no problems changing the AUTH system because I previously implemented it in other projects.
