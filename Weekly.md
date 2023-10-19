@@ -251,4 +251,20 @@ This week we did not have any issues.
 
 # Meeting 9 | 05-10-23
 
+## Manuel Villegas Michel
+
+**What did we do last week?** Last week I worked on the analytics of the project, creating the charts with the ChartJS dependencies, and creating the data page on the application.
+
+**What are we doing this week?** This week I worked on more charts, now divided by the date of creation of each post. A line chart showing each month and different charts with the number of weeks in each month
+
+**Was there a problem that we faced?** The only inconvenience that I faced was determining the number of weeks in each month, but with the help of basic operations, that was solved.
+
 # Meeting 10 | 19-10-23
+
+## Manuel VIllegas Michel
+
+**What did we do last week?** Last week, I finished all the analytics and charts for the admin on the respective page.
+
+**What are we doing this week?** This week I started with the implementation of the educator and the respective pages, searching for educators, and finding a way to update their schedules and offices.
+
+**Was there a problem that we faced?** I did not encounter any problems this week.
