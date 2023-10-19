@@ -251,6 +251,4 @@ This week we did not have any issues.
 
 # Meeting 9 | 05-10-23
 
-# Meeting 10 | 12-10-23
-
-# Meeting 11 | 19-10-23
+# Meeting 10 | 19-10-23
