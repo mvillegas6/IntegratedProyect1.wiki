@@ -248,3 +248,9 @@ This week we did not have any issues.
 **What are we doing this week?** This week I completed the pagination for the different views in the user personal panel, allowing him to see his own posts and the liked posts.
 
 **Was there a problem that we faced?** We faced a problem with the different browsers we use, the different default styles on each one can sometimes interfere with the design we planed for the app.
+
+# Meeting 9 | 05-10-23
+
+# Meeting 10 | 12-10-23
+
+# Meeting 11 | 19-10-23
