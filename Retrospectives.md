@@ -20,3 +20,14 @@ In the second review, we were warned about some copyright issues with the file u
 In a self-retrospective, we should better organize the backlog of the project, labeling the functionalities with the designated SPRINT in which they were made and writing comments inside to let our teammates know how it works.
 
 **What should we stop doing?** We should stop investing most of our time in order to make the UI look good before implementing the functionality.
+
+# Delivery 3
+
+**What actions should we still take?** 
+During this SPRINT we focused all our attention on making the app functional and easy to handle, with that we achieved a better-looking app with a lot of new functionalities that enrich the user perspective and interaction. That made the team realize that we need to keep focusing on that balance to make our work sessions more productive and efficient.
+
+**What should we start to do?**
+We should start focusing on finding where to deploy our app in order achieve the goals of the 4th SPRINT, also give the service a more EAFIT looking image, specifically changing the photos in the app.
+
+**What should we stop doing?**
+This SPRIT we were a little late at developing the recommendations the teacher gave us last SPRINT, may be we need to solve this issue first thing in the new SPRINT.
