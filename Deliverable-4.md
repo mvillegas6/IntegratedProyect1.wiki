@@ -6,9 +6,33 @@ The requirements must be written in the correct format.]
 
 | Requirement identifier | Requirement | Developed (Yes / No) |
 |---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+|  RF1 | If the user is registered and wants to publish a post then, the System shall provide the user with the ability to fill the post form, the body should be below 300 characters.  |  YES |
+|  RF2 |   |   |
+|  RF3 |   |   |
+|  RF4 |   |   |
+|  RF5 |   |   |
+|  RF6 |   |   |
+|  RF7 |   |   |
+|  RF8 |   |   |
+|  RF9 |   |   |
+|  RF10 |   |   |
+|  RF11 |   |   |
+|  RF12 |   |   |
+|  RF13 |   |   |
+|  RF14 |   |   |
+|  RF15 |   |   |
+|  RF16 |   |   |
+|  RF17 |   |   |
+|  RF18 |   |   |
+|  RF19 |   |   |
+|  RF20 |   |   |
+|  RF21 |   |   |
+|  RF22 |   |   |
+|  RF23 |   |   |
+|  RF24 |   |   |
+|  RF25 |   |   |
+|  RF26 |   |   |
+|  RF27 |   |   |
 
 # 2. Poster
 
