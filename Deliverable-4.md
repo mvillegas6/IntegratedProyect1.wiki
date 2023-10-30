@@ -70,13 +70,7 @@ and fill in the following table.]
 |   |   |   |
 
 # 5. Repository
-[In GitHub should be the repository with the commits of each of the members. In addition, each
-commit must have descriptive and clear comments (indicating which requirement is being
-developed).
-In the README file indicate:
-- The libraries that must be installed before running the program. The commands (with their
-respective parameters, if required) to install the libraries.
-- The commands (with their respective parameters, if required) to run the program.]
+Click [here](https://github.com/mvillegas6/IntegratedProyect1) to redirect to the main repo page; there you can see the commits and, at the end, the README file.
 
 # 6. Video
 Add the link to the video, ensuring access (YouTube, Vimeo).
