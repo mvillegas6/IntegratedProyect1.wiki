@@ -88,17 +88,7 @@ Video structure:
 minutes]
 
 # 7. Project Management
-## 7.1. Backlog
-[Requirements in the requested structure and with acceptance criteria, updated status, tasks and
-responsible individuals.]
-## 7.2. Weekly Meetings
-[Record weekly meetings (each student should answer: What did you do last week? What are you going to do this
-week? Are there any obstacles in the way?). Meetings with the Product Owner must be recorded. Follow-up
-activities with project managers should be participated in and recorded]
-## 7.3. Retrospective
-[Record Sprint Restrospective after the Sprint Review. Answer the questions: What should we continue to do (best
-practices)? What should we start doing (process improvements)? What should we stop doing (process problems and
-bottlenecks)?].
+To see the requirements and their status, follow the link to the [backlog](https://github.com/users/mvillegas6/projects/1) page. Also, to see the weekly meetings and different tasks, you can go to the [wiki](https://github.com/mvillegas6/IntegratedProyect1/wiki) page.
 
 # 8. Sprint Review
 [1. Pitch from a single team member.
