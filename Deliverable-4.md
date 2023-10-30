@@ -31,14 +31,7 @@ The requirements must be written in the correct format.]
 |  RF23 | If the user is logged in then, the System should provide the user with the ability to use full functionalities of the app, this functionalities are: Create posts, read posts, update posts, delete posts, comment inside posts, join groups, access to monitors and other profiles personal panels. | YES |
 
 # 2. Poster
-
-Make an infographic (in 1 page) of the Product/Service, which should contain the following parts:
-1. Product Name
-2. Authors + University
-3. Problem it solves
-4. Description of the product
-5. Innovation, Differentiators, Product Benefits
-
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736834/ccb61d89-733b-4d2b-a2b5-25c89bd393c9)
 # 3. System design
 
 ## 3.1. Data Model
