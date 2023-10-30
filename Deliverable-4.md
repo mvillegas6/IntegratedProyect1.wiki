@@ -65,8 +65,8 @@ and fill in the following table.]
 
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
 |---|---|---|
-| Error messages do not appear when the login is not successful. | Show error message telling there was a error with username or password |   |
-|   |   |   |
+| Error messages do not appear when the login is not successful. | Show error message telling there was a error with username or password. |   |
+|  |   |   |
 |   |   |   |
 
 # 5. Repository
