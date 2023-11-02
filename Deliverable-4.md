@@ -46,11 +46,8 @@ relationships. The diagram must represent all the methods of the class diagram. 
 must be made in a CASE tool and respect the rules of the graphical notation of UML.]
 
 ## 3.3. Deployment View
-[Make a Deployment Diagram illustrating how the different elements of the system (physical
-product, software, hardware, networks) are integrated to provide the required functionality. The
-diagram should show the selected architecture. Include the technologies to be used, including
-names and, if applicable, versions of those technologies. This diagram must be made in a CASE
-tool and respect the rules of the graphical notation of UML.]
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/658ca4a9-dfd3-4a57-833f-58238a4636ad)
+https://www.canva.com/design/DAFwC70xBQw/iN6mpshKCJvNE6Y_2tWtLw/edit
 
 # 4. Usability analysis
 [Perform a usability analysis of the solution. Capture information of users interacting with the solution
