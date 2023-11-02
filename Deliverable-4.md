@@ -41,9 +41,8 @@ this corresponds to the management of information in a permanent way (persistenc
 suggested to make a standardized relational model.]
 
 ## 3.2. Implementation View
-[Make a Component Diagram representing the software modules and their dependency
-relationships. The diagram must represent all the methods of the class diagram. This diagram
-must be made in a CASE tool and respect the rules of the graphical notation of UML.]
+![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736834/b925cd70-2846-4501-8f65-aa8589ef2055)
+
 
 ## 3.3. Deployment View
 ![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736839/658ca4a9-dfd3-4a57-833f-58238a4636ad)
