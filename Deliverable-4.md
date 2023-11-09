@@ -53,7 +53,7 @@ and fill in the following table.]
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
 |---|---|---|
 | Error messages do not appear when the login is not successful. | Show error message telling there was a error with username or password. |   |
-|  |   |   |
+| When a user open the service on a mobile device the UI does not adjust to the resolution and screen size | Making media queries in the CSS  |   |
 |   |   |   |
 
 # 5. Repository
