@@ -316,3 +316,31 @@ This week I still working on adding new features to the groups section
 
 **Was there a problem that we faced?**
 This week we did not have any issues.
+
+# Meeting 10 | 26-10-23
+
+## Manuel Villegas Michel
+
+**What did we do last week?** Last week, I finished the educators respective pages.
+
+**What are we doing this week?** This week, we started thinking about non-functional items to improve the app.
+
+**Was there a problem that we faced?** I did not encounter any problems this week.
+
+## Miguel Vásquez Bojanini
+
+## Esteban Muriel Roldan
+
+# Meeting 10 | 02-11-23
+
+## Manuel Villegas Michel
+
+**What did we do last week?** Last week, we decided what non-functional requirements we were going to improve for the final sprint.
+
+**What are we doing this week?** This week, we are going to start developing these non-functional requirements, and I am going to test the deployment of the app on render.
+
+**Was there a problem that we faced?** There are some code errors that are a problem for the deployment.
+
+## Miguel Vásquez Bojanini
+
+## Esteban Muriel Roldan
