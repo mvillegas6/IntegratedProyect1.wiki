@@ -80,10 +80,3 @@ minutes]
 To see the requirements and their status, follow the link to the [backlog](https://github.com/users/mvillegas6/projects/1) page. Also, to see the weekly meetings and different tasks, you can go to the [wiki](https://github.com/mvillegas6/IntegratedProyect1/wiki) page.
 
 You can access the retrospective page from [here](https://github.com/mvillegas6/IntegratedProyect1/wiki/Retrospectives).
-
-
-# 8. Sprint Review
-[1. Pitch from a single team member.
-2. Demo of functionality by member, they must be the most representative of the problem. Present the requirements
-developed for this Sprint, remembering that they must be those of greatest value to the final product.]
-Universidad EAFIT Página 5 / 5
