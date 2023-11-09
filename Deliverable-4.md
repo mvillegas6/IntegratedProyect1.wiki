@@ -35,10 +35,8 @@ The requirements must be written in the correct format.]
 # 3. System design
 
 ## 3.1. Data Model
-[Present the Data Model of your product. A data model shows the logical structure of the data,
-including the relationships between them, how they are stored and how they are accessed. All
-this corresponds to the management of information in a permanent way (persistence). It is
-suggested to make a standardized relational model.]
+<img width="1083" alt="Captura de pantalla 2023-10-14 a la(s) 6 05 20 p  m" src="https://github.com/mvillegas6/IntegratedProyect1/assets/103463738/bf2a717d-1ca4-4e32-9cda-99311d47c9ca">
+
 
 ## 3.2. Implementation View
 ![image](https://github.com/mvillegas6/IntegratedProyect1/assets/140736834/b925cd70-2846-4501-8f65-aa8589ef2055)
