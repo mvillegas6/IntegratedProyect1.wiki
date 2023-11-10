@@ -329,6 +329,12 @@ This week we did not have any issues.
 
 ## Miguel Vásquez Bojanini
 
+**What did we do last week?** Last week I focused on fixing the problems with MongoDB and the legacy models in the service, changing the authentication system completely, and making it more flexible and customizable for us the developers.
+
+**What are we doing this week?** This week, we started thinking about non-functional items to improve the app.
+
+**Was there a problem that we faced?** I didn't have any problems.
+
 ## Esteban Muriel Roldan
 
 # Meeting 10 | 02-11-23
@@ -342,5 +348,11 @@ This week we did not have any issues.
 **Was there a problem that we faced?** There are some code errors that are a problem for the deployment.
 
 ## Miguel Vásquez Bojanini
+
+**What did we do last week?** This week, we started thinking about non-functional items to improve the app.
+
+**What are we doing this week?** This week, I focused on making corrections to the last deliverable. 
+
+**Was there a problem that we faced?** I didn't have any problems.
 
 ## Esteban Muriel Roldan
